@@ -7,7 +7,7 @@ Lets just recap on how to install the plugin before we get into it:
 * The add-on will appear in the list, simply click the checkbox next to it’s title to activate it.
 
 ## Creating Capsule Data
-When you install Capsule for the first time you'll be prompted to Create Capsule Data.  This will create a little empty object in the scene called, '>>Capsule Blend File Data<' which will be hidden and locked, and this contains the export presets you've created.  Feel free to move it wherever you want in the scene just _**DONT RENAME OR DELETE IT.**_
+When you install Capsule for the first time you'll be prompted to Create Capsule Data.  This will create a little empty object in the scene called, '>>Capsule Blend File Data<' which will be hidden and locked, and this contains the export presets you've created.  Feel free to move it wherever you want just _**DONT RENAME OR DELETE IT.**_
 
 
 ## The THREE PANELS
