@@ -21,3 +21,27 @@ File Locations are made and organized in the Properties Panel (go to the Scene t
 
 REALLY IMPORTANT COOL THING: In the file browser if you click the cog icon in the top-right corner you'll see a tickbox called 'Relative Path'.  Leaving it on means that your exports will always be exported relative to the location of the .blend file's location.  Tick it off if you always want to save it in one specific location regardless of where the .blend file is moved, saved or shared.
 
+
+# Marking and Editing Objects and Collections
+Now we have an Export Preset and File Location we can assign them to our exports!
+
+* In the 3D View open the Sidebar and click on the Capsule tab.  This menu will let you edit the export settings of anything you select.
+
+* The top of the menu has a "Objects" and "Collections" tab.  Use this to switch modes between editing Object exports and Collection exports.
+
+* Below that you'll see a box with a triangle and text label that shows the currently selected object(s) and collection(s).  
+
+* If you have more than one of either selected in the 3D view _**you can click the triangle to reveal all the objects and collections you have selected**_ with tickboxes next to them.  You can use those ticks to decide what you actually want to assign export properties to (VERY IMPORTANT for collections as objects will often belong to multiple).
+
+
+Below this are the settings available to assign to potential exports:
+* Enable Export - Enables the item to be exported with Capsule.
+* Origin Export - Decides how the origin of the item is decided.  If Scene is selected, the origin of the export will be the origin of the scene and if Object, it will be the origin of the Object being edited (or the object defined if you're editing a collection).
+* Hierarchy (Collections only) - Determines how many levels down in the Collection's hierarchy Capsule will fetch objects for export.
+* File Location - The location you want to export the selected item to (hey you made this beforehand!)
+* Export Preset - The export preset you want to use to export the selected item (hey you also made this beforehand!)
+
+Thats it.  As long as you have an Object or Collection marked for export and as long as it has a File Location and Export Preset defined it can be exported.
+
+# Finally Exporting It
+To export it, simply hit the Export All button either in the Selection menu or in Capsule's Properties Panel menu under Export Options.  You can also choose "Export Selected" if you have a lot of items marked for export and you only want to export a few.
