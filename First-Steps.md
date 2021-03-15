@@ -14,9 +14,9 @@ When you install Capsule for the first time you'll be prompted to Create Capsule
 Capsule can be summed up in three panels:
 
 ### Addon Preferences
-This menu is tucked under the Capsule entry in the Addons menu, the same one you used to install Blender.  This menu has four individual dropdown boxes:
+This menu is tucked under the Capsule entry in the Addons menu, the same one you used to install Capsule.  This menu has four individual dropdown boxes:
 
-* **Saved Presets** - This is a place for Export Presets that are saved directly on the addon rather than the .blend file you're using as well as the Unity and UE4 Standard exports that are included.  Under the list is a big "Add to Active Export Presets* button which adds the selected preset into the Active Export Presets list.
+* **Saved Presets** - This is a place for Export Presets that are saved directly on the addon rather than the .blend file you're using, as well as the Unity and UE4 Standard exports that are included.  Under the list is a big "Add to Active Export Presets* button which adds the selected preset into the Active Export Presets list.
 
 * **Active Export Presets** - These are the export presets that are saved in the currently loaded .blend file, and in this menu you can create and customize them.  You need to make at least one Active Export Preset to export assets using Capsule.
 
