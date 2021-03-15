@@ -25,4 +25,9 @@ This menu is tucked under the Capsule entry in the Addons menu, the same one you
 * **Extra Settings** - A few extra settings for configuring Capsule's behaviour and one big reset button if you want to zero out all the settings you've applied to objects in this file.
 
 ### Selection Menu
-You'll find this in the 3D View Sidebar under the "Capsule" tab and you use this to edit the export settings of anything you select.  You can also use this 
+You'll find this in the 3D View Sidebar under the "Capsule" tab and you use this to edit the export settings of anything you select.
+
+### Export Lists
+You'll find this in the Properties Panel under Scene, then under the Capsule dropdown.  This lets you get an overview of all the Objects and Collections you've marked for export and lets you edit them.
+
+_**Also this is where you can make File Locations**_, this is a centralized list of all the locations you want to export assets to and you need one of these to export assets with Capsule.
