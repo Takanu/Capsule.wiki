@@ -10,10 +10,16 @@ Export Presets are made and organized in the Addon Preferences menu (open up the
 You can either...
 * Browse the Saved Presets menu and add one you like to your file by selecting it on the list and hitting the big "Add to Active Export Presets" button
 
+![](https://i.imgur.com/q4pSfnA.png)
+
 * Open the Active Export Presets menu and click the + button next to the list box.  You can double-click the list text to rename the preset, then change the General and File Format settings below the list box to your liking.  Be sure to hover the cursor over options to see more details about what it does.
+
+![](https://i.imgur.com/fH9ScLW.png)
 
 ## Making a File Location
 File Locations are made and organized in the Properties Panel (go to the Scene tab, then open the Capsule dropdown menu).  In this menu you'll see three more dropdown menus - Export List, File Locations and Export Options.
+
+![](https://i.imgur.com/KdpEHjN.png)
 
 * Open the File Locations dropdown and click the + button next to the list box, and double-click the new item to rename it to your liking.
 
@@ -21,9 +27,13 @@ File Locations are made and organized in the Properties Panel (go to the Scene t
 
 REALLY IMPORTANT COOL THING: In the file browser if you click the cog icon in the top-right corner you'll see a tickbox called 'Relative Path'.  Leaving it on means that your exports will always be exported relative to the location of the .blend file's location.  Tick it off if you always want to save it in one specific location regardless of where the .blend file is moved, saved or shared.
 
+![](https://i.imgur.com/OI69Xze.png)
+
 
 # Marking and Editing Objects and Collections
 Now we have an Export Preset and File Location we can assign them to our exports!
+
+![](https://i.imgur.com/ShqPzlO.png)
 
 * In the 3D View open the Sidebar and click on the Capsule tab.  This menu will let you edit the export settings of anything you select.
 
@@ -33,8 +43,10 @@ Now we have an Export Preset and File Location we can assign them to our exports
 
 * If you have more than one of either selected in the 3D view _**you can click the triangle to reveal all the objects and collections you have selected**_ with tickboxes next to them.  You can use those ticks to decide what you actually want to assign export properties to (VERY IMPORTANT for collections as objects will often belong to multiple).
 
-
 Below this are the settings available to assign to potential exports:
+
+![](https://i.imgur.com/0YW8psN.png)
+
 * Enable Export - Enables the item to be exported with Capsule.
 * Origin Export - Decides how the origin of the item is decided.  If Scene is selected, the origin of the export will be the origin of the scene and if Object, it will be the origin of the Object being edited (or the object defined if you're editing a collection).
 * Hierarchy (Collections only) - Determines how many levels down in the Collection's hierarchy Capsule will fetch objects for export.
