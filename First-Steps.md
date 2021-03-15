@@ -27,6 +27,8 @@ This menu is tucked under the Capsule entry in the Addons menu, the same one you
 ### Selection Menu
 You'll find this in the 3D View Sidebar under the "Capsule" tab and you use this to edit the export settings of anything you select.
 
+You'll also get similar features if you hit the 'E' key to bring up the pie menu (you can change this in Addon Preferences).
+
 ### Export Lists
 You'll find this in the Properties Panel under Scene, then under the Capsule dropdown.  This lets you get an overview of all the Objects and Collections you've marked for export and lets you edit them.
 
