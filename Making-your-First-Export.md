@@ -46,4 +46,4 @@ Thats it.  As long as you have an Object or Collection marked for export and as 
 # Finally Exporting It
 To export it, simply hit the Export All button either in the Selection menu or in Capsule's Properties Panel menu under Export Options.  You can also choose "Export Selected" if you have a lot of items marked for export and you only want to export a few.
 
-The nice thing about Capsule is once you have the Export Presets or File Locations you want it becomes very easy to export things - simply tick it and select the things you want.  As you edit your file and make changes you can hit "Export All" or "Export Selected" and Capsule does everything for you.
+The nice thing about Capsule is once you have the Export Presets or File Locations you want it becomes very easy to export things - simply tick it and select the things you want.  As you edit your file and make changes you can hit "Export All" or "Export Selected" and Capsule will update your exports without you having to do anything else.
